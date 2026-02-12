@@ -18,7 +18,7 @@ function setup() {
   bolav = new Bola(100, 3, 'red'); 
   
   // bolaa ganha vida: altura 300, rápida (5), cor azul
-  bolaa = new Bola(300, 5, 'blue');
+  bolaa = new Bola(300, 8, 'blue');
 }
 
 // --- DRAW: Roda em loop (60 vezes por segundo) ---
