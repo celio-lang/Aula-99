@@ -8,8 +8,10 @@ function setup() {
   // A ordem agora é: (X Inicial, Y Inicial, Vel X, Vel Y, Cor)
   
   // Bola Vermelha: Começa na esquerda (0), meio da altura (200)
-  // Anda 5 no X (direita), 0 no Y (nem sobe nem desce)
+  // Anda 5 no X (direitsaa), 0 no Y (nem sobe nem desce) - Teste error
   bolaHorizontal = new Bola(0, 200, 5, 0, 'red'); 
+  console.error();
+  
   
   // Bola Azul: Começa no meio da tela (300), LÁ EMBAIXO (400)
   // Anda 0 no X, e -5 no Y (O negativo faz SUBIR!)
